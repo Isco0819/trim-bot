@@ -1,0 +1,38 @@
+{
+  "files": [
+    "src/legacy/old-helper.ts",
+    "src/utils/deprecated.ts",
+    "test/fixtures/unused-mock.ts"
+  ],
+  "issues": [
+    {
+      "file": "src/lib/formatter.ts",
+      "exports": [
+        { "type": "export", "name": "formatDate", "line": 12, "col": 0 },
+        { "type": "export", "name": "parseDate", "line": 24, "col": 0 }
+      ],
+      "types": [],
+      "duplicates": []
+    },
+    {
+      "file": "src/components/Button.tsx",
+      "exports": [
+        { "type": "export", "name": "ButtonVariant", "line": 5, "col": 0 }
+      ],
+      "types": [],
+      "duplicates": []
+    },
+    {
+      "file": "src/store/selectors.ts",
+      "exports": [
+        { "type": "export", "name": "selectUserById", "line": 31, "col": 0 }
+      ],
+      "types": [],
+      "duplicates": []
+    }
+  ],
+  "unlisted": [
+    { "name": "lodash", "file": "src/utils/helpers.ts", "line": 3, "col": 0 },
+    { "name": "moment", "file": "src/lib/formatter.ts", "line": 1, "col": 0 }
+  ]
+}
